@@ -1,0 +1,30 @@
+:root { --ink:#1f2328; --quiet:#57606a; --line:#d0d7de; --blue:#1f6feb; --green:#1a7f37; --red:#cf222e; --yellow:#9a6700; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:#f6f8fa; line-height:1.45; }
+main { max-width:560px; margin:0 auto; padding:24px 16px 48px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:16px; }
+h1 { font-size:22px; margin:0 0 4px; }
+h2 { font-size:16px; margin:0 0 10px; }
+.sub { color:var(--quiet); margin:0 0 16px; }
+.tr { color:var(--quiet); }
+table { border-collapse:collapse; width:100%; margin:4px 0 8px; }
+td { padding:6px 0; vertical-align:top; border-bottom:1px solid #eaeef2; overflow-wrap:anywhere; }
+td.k { color:var(--quiet); width:42%; padding-right:12px; }
+a.btn, button { display:block; width:100%; text-align:center; font:inherit; font-size:16px; padding:14px 16px; border-radius:10px;
+  border:1px solid var(--blue); background:var(--blue); color:#fff; text-decoration:none; margin:10px 0; cursor:pointer; }
+a.btn.secondary, button.secondary { background:#fff; color:var(--blue); }
+button.danger { background:var(--red); border-color:var(--red); }
+button.good { background:var(--green); border-color:var(--green); }
+button:disabled { opacity:.5; cursor:default; }
+textarea { width:100%; min-height:70px; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; }
+.note { border-radius:8px; padding:10px 12px; margin:10px 0; }
+.note.warn { background:#fff8c5; border:1px solid #d4a72c; }
+.note.ok { background:#dafbe1; border:1px solid #4ac26b; }
+.note.bad { background:#ffebe9; border:1px solid #ff8182; }
+.note.info { background:#ddf4ff; border:1px solid #54aeff; }
+.pill { display:inline-block; font-size:13px; padding:2px 10px; border-radius:999px; background:#eaeef2; }
+.pill.PENDING { background:#fff8c5; color:var(--yellow); }
+.pill.APPROVED { background:#dafbe1; color:var(--green); }
+.pill.CANCELLED, .pill.DECLINED, .pill.REJECTED { background:#ffebe9; color:var(--red); }
+.small { font-size:13px; color:var(--quiet); }
+footer { text-align:center; font-size:12px; color:var(--quiet); margin:0 0 24px; }
