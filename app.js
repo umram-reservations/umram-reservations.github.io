@@ -124,7 +124,7 @@
       el('p', { cls: 'sub', text: 'Bu rezervasyonu iptal etmek istiyor musunuz?' }),
       table(view.rows),
       btn, result,
-      el('p', { cls: 'small', text: 'Cancelling frees the room for others and cannot be undone. / İptal, salonu başkalarına açar ve geri alınamaz.' })));
+      el('p', { cls: 'small', text: 'Cancelling frees the room for others and cannot be undone. / İptal, odayı başkalarına açar ve geri alınamaz.' })));
   }
 
   // ---------- The review page (assistants) ----------
